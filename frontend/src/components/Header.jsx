@@ -1,0 +1,72 @@
+import React, { useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { Menu, X } from 'lucide-react';
+
+const Header = () => {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const location = useLocation();
+
+  const navItems = [
+    { name: 'Home', path: '/' },
+    { name: 'Meet Us', path: '/meet-us' },
+    { name: 'Our Creations', path: '/creations' },
+    { name: 'Podcast', path: '/podcast' }
+  ];
+
+  const isActive = (path) => location.pathname === path;
+
+  return (
+    <header className="dark-header">
+      <div className="flex items-center justify-between w-full">
+        <Link to="/" className="flex items-center gap-4">
+          <img 
+            src="https://customer-assets.emergentagent.com/job_ba49e502-e040-4bc8-9329-e16b96d2d052/artifacts/vgihsuqy_Original%20Media%20Production%20Logo.png" 
+            alt="Original Media Production" 
+            className="dark-logo"
+          />
+        </Link>
+
+        {/* Desktop Navigation */}
+        <nav className="hidden md:flex dark-nav">
+          {navItems.map((item) => (
+            <Link
+              key={item.path}
+              to={item.path}
+              className={`dark-nav-link ${isActive(item.path) ? 'active' : ''}`}
+            >
+              {item.name}
+            </Link>
+          ))}
+        </nav>
+
+        {/* Mobile Menu Button */}
+        <button
+          className="md:hidden text-white"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        >
+          {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+        </button>
+      </div>
+
+      {/* Mobile Navigation */}
+      {mobileMenuOpen && (
+        <div className="md:hidden absolute top-20 left-0 w-full bg-black border-t border-white/25 py-4">
+          <nav className="flex flex-col gap-4 px-6">
+            {navItems.map((item) => (
+              <Link
+                key={item.path}
+                to={item.path}
+                className={`dark-nav-link ${isActive(item.path) ? 'active' : ''}`}
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                {item.name}
+              </Link>
+            ))}
+          </nav>
+        </div>
+      )}
+    </header>
+  );
+};
+
+export default Header;
