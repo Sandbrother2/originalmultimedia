@@ -138,4 +138,84 @@ export const mockPodcastEpisodes = [
   }
 ];
 
-export const categories = ['All', 'Documentary', 'Commercial', 'Music Video', 'Film'];\n\nexport const mockBookings = [\n  {\n    id: '1',\n    name: 'Sarah Mitchell',\n    email: 'sarah.mitchell@email.com',\n    phone: '+1 (416) 555-0123',\n    service: 'Documentary Production',\n    date: '2025-01-15',\n    time: '10:00 AM',\n    message: 'Looking to create a documentary about Toronto\\'s urban development. Budget around $50,000. Timeline: 6 months.',\n    status: 'pending'\n  },\n  {\n    id: '2',\n    name: 'Michael Chen',\n    email: 'mchen@business.com',\n    phone: '+1 (604) 555-0198',\n    service: 'Commercial Video',\n    date: '2025-01-18',\n    time: '2:00 PM',\n    message: 'Need a 30-second commercial for tech startup. Fast turnaround needed - 2 weeks.',\n    status: 'confirmed'\n  },\n  {\n    id: '3',\n    name: 'Emily Rodriguez',\n    email: 'emily.r@musiclabel.com',\n    phone: '+1 (514) 555-0234',\n    service: 'Music Video Production',\n    date: '2025-01-20',\n    time: '11:00 AM',\n    message: 'Music video for emerging artist. Creative concept ready. Budget: $25,000.',\n    status: 'confirmed'\n  },\n  {\n    id: '4',\n    name: 'David Thompson',\n    email: 'dthompson@podcast.ca',\n    phone: '+1 (431) 555-0167',\n    service: 'Podcast Recording',\n    date: '2025-01-22',\n    time: '9:00 AM',\n    message: 'Weekly podcast recording sessions for business show. Need long-term partnership.',\n    status: 'completed'\n  },\n  {\n    id: '5',\n    name: 'Jennifer Lee',\n    email: 'jlee@corporate.com',\n    phone: '+1 (403) 555-0145',\n    service: 'Corporate Video',\n    date: '2025-01-25',\n    time: '3:00 PM',\n    message: 'Annual corporate video for internal communications. 5-7 minutes length.',\n    status: 'pending'\n  },\n  {\n    id: '6',\n    name: 'Robert Kim',\n    email: 'rkim@events.com',\n    phone: '+1 (647) 555-0189',\n    service: 'Event Coverage',\n    date: '2025-02-01',\n    time: '1:00 PM',\n    message: 'Wedding coverage - full day event. Need cinematographer and photographer.',\n    status: 'pending'\n  },\n  {\n    id: '7',\n    name: 'Amanda Foster',\n    email: 'amanda.foster@agency.com',\n    phone: '+1 (778) 555-0223',\n    service: 'Post-Production Services',\n    date: '2025-01-12',\n    time: '4:00 PM',\n    message: 'Need color grading and sound design for existing footage. 45 minutes of content.',\n    status: 'completed'\n  }\n];
+export const categories = ['All', 'Documentary', 'Commercial', 'Music Video', 'Film'];
+
+export const mockBookings = [
+  {
+    id: '1',
+    name: 'Sarah Mitchell',
+    email: 'sarah.mitchell@email.com',
+    phone: '+1 (416) 555-0123',
+    service: 'Documentary Production',
+    date: '2025-01-15',
+    time: '10:00 AM',
+    message: 'Looking to create a documentary about Toronto urban development. Budget around $50,000. Timeline: 6 months.',
+    status: 'pending'
+  },
+  {
+    id: '2',
+    name: 'Michael Chen',
+    email: 'mchen@business.com',
+    phone: '+1 (604) 555-0198',
+    service: 'Commercial Video',
+    date: '2025-01-18',
+    time: '2:00 PM',
+    message: 'Need a 30-second commercial for tech startup. Fast turnaround needed - 2 weeks.',
+    status: 'confirmed'
+  },
+  {
+    id: '3',
+    name: 'Emily Rodriguez',
+    email: 'emily.r@musiclabel.com',
+    phone: '+1 (514) 555-0234',
+    service: 'Music Video Production',
+    date: '2025-01-20',
+    time: '11:00 AM',
+    message: 'Music video for emerging artist. Creative concept ready. Budget: $25,000.',
+    status: 'confirmed'
+  },
+  {
+    id: '4',
+    name: 'David Thompson',
+    email: 'dthompson@podcast.ca',
+    phone: '+1 (431) 555-0167',
+    service: 'Podcast Recording',
+    date: '2025-01-22',
+    time: '9:00 AM',
+    message: 'Weekly podcast recording sessions for business show. Need long-term partnership.',
+    status: 'completed'
+  },
+  {
+    id: '5',
+    name: 'Jennifer Lee',
+    email: 'jlee@corporate.com',
+    phone: '+1 (403) 555-0145',
+    service: 'Corporate Video',
+    date: '2025-01-25',
+    time: '3:00 PM',
+    message: 'Annual corporate video for internal communications. 5-7 minutes length.',
+    status: 'pending'
+  },
+  {
+    id: '6',
+    name: 'Robert Kim',
+    email: 'rkim@events.com',
+    phone: '+1 (647) 555-0189',
+    service: 'Event Coverage',
+    date: '2025-02-01',
+    time: '1:00 PM',
+    message: 'Wedding coverage - full day event. Need cinematographer and photographer.',
+    status: 'pending'
+  },
+  {
+    id: '7',
+    name: 'Amanda Foster',
+    email: 'amanda.foster@agency.com',
+    phone: '+1 (778) 555-0223',
+    service: 'Post-Production Services',
+    date: '2025-01-12',
+    time: '4:00 PM',
+    message: 'Need color grading and sound design for existing footage. 45 minutes of content.',
+    status: 'completed'
+  }
+];
