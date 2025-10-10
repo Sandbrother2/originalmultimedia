@@ -54,6 +54,11 @@ const Footer = () => {
                   Podcast
                 </Link>
               </li>
+              <li>
+                <Link to="/booking" className="text-white/70 hover:text-cyan-400 transition-colors text-base">
+                  Booking
+                </Link>
+              </li>
             </ul>
           </div>
 
