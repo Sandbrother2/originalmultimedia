@@ -107,6 +107,7 @@ const MeetUs = () => {
                     src={member.image} 
                     alt={member.name}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    style={member.name === 'John Abdelnour' ? { objectPosition: 'center 30%' } : {}}
                   />
                 </div>
                 <div className="p-6">
