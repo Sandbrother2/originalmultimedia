@@ -96,7 +96,7 @@ const MeetUs = () => {
       <section className="py-20 px-6 md:px-20">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-12 text-center">Our Team</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
             {mockTeamMembers.map((member) => (
               <div 
                 key={member.id} 
