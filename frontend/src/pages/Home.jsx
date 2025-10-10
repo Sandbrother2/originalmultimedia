@@ -14,7 +14,7 @@ const Home = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 px-6 md:px-20 overflow-hidden">
+      <section className="relative pb-20 px-6 md:px-20 overflow-hidden" style={{ paddingTop: '180px' }}>
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
