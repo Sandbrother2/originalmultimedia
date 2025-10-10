@@ -189,6 +189,8 @@ input[type="range"]::-moz-range-thumb {
 
 /* CANADA ON Button - Special Styling */
 .canada-on-button {
+  background: #FF0000 !important;
+  color: #FFFFFF !important;
   border: none;
   border-radius: 0px;
   transition: all 0.4s ease-in-out;
@@ -196,10 +198,10 @@ input[type="range"]::-moz-range-thumb {
 }
 
 .canada-on-button:hover {
-  background: #FF0000 !important;
-  color: #FFFFFF !important;
+  background: #00FFFF !important;
+  color: #000000 !important;
   transform: scale(1.1);
-  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
 }
 
 .canada-on-button:active {
