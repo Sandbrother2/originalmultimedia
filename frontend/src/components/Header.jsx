@@ -69,14 +69,13 @@ const Header = () => {
                 {item.name}
               </Link>
             ))}
-            <a
-              href="#"
-              className="mt-2 px-6 py-3 bg-cyan-400 text-black font-semibold text-sm tracking-wider text-center transition-all duration-400"
-              style={{ border: 'none', borderRadius: '0px' }}
+            <Link
+              to="/canada-2025"
+              className="canada-on-button mt-2 px-6 py-3 bg-cyan-400 text-black font-semibold text-sm tracking-wider text-center"
               onClick={() => setMobileMenuOpen(false)}
             >
               CANADA ON
-            </a>
+            </Link>
           </nav>
         </div>
       )}
