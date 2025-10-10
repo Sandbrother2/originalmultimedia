@@ -3,31 +3,17 @@
 export const mockTeamMembers = [
   {
     id: '1',
-    name: 'John Smith',
-    role: 'Creative Director',
-    bio: 'Award-winning director with 15+ years in media production. Specializes in documentary filmmaking and branded content.',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop'
+    name: 'John Abdelnour',
+    role: 'Founder/Art Director',
+    bio: 'Founder and Art Director with 8+ years of experience in creative direction, visual storytelling, and brand development.',
+    image: 'https://customer-assets.emergentagent.com/job_dark-media-hub-1/artifacts/ezz8mtez_John%20Abdelnour.jpg'
   },
   {
     id: '2',
-    name: 'Sarah Johnson',
-    role: 'Lead Producer',
-    bio: 'Podcast host and producer passionate about storytelling. 10 years experience in audio production and content creation.',
-    image: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop'
-  },
-  {
-    id: '3',
-    name: 'Michael Chen',
-    role: 'Senior Editor',
-    bio: 'Master of post-production with expertise in color grading, sound design, and visual effects.',
-    image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop'
-  },
-  {
-    id: '4',
-    name: 'Emily Rodriguez',
-    role: 'Content Strategist',
-    bio: 'Strategic thinker who transforms ideas into compelling narratives. Specializes in brand storytelling.',
-    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop'
+    name: 'Amr Abdelwaheb',
+    role: 'Media Director/Journalist',
+    bio: 'Media Director and Journalist with 15+ years of experience in journalism, content creation, and media production.',
+    image: 'https://customer-assets.emergentagent.com/job_dark-media-hub-1/artifacts/hk43jm6i_Amr%20Abdelwaheb.jpg'
   }
 ];
 
