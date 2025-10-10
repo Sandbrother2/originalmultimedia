@@ -4,7 +4,7 @@ import { Mail, Phone, MapPin, Instagram, Youtube, Twitter } from 'lucide-react';
 
 const Footer = () => {
   return (
-    <footer className="bg-black border-t border-white/25 mt-40">
+    <footer className="bg-black border-t border-white/25 mt-40" style={{ minHeight: '150px' }}>
       <div className="max-w-7xl mx-auto px-6 md:px-20 py-16">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           {/* Company Info */}
