@@ -40,7 +40,7 @@ const Header = () => {
           ))}
           <Link
             to="/canada-2025"
-            className="canada-on-button ml-6 px-6 py-3 bg-cyan-400 text-black font-semibold text-sm tracking-wider"
+            className="canada-on-button ml-6 px-6 py-3 font-semibold text-sm tracking-wider"
           >
             CANADA ON
           </Link>
