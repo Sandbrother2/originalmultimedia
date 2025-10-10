@@ -6,7 +6,7 @@ export const mockTeamMembers = [
     name: 'John Abdelnour',
     role: 'Founder/Art Director',
     bio: 'Founder and Art Director with 8+ years of experience in creative direction, visual storytelling, and brand development.',
-    image: 'https://customer-assets.emergentagent.com/job_dark-media-hub-1/artifacts/ezz8mtez_John%20Abdelnour.jpg'
+    image: 'https://customer-assets.emergentagent.com/job_dark-media-hub-1/artifacts/rxj0dsdc_John%20Abdelnour.jpg'
   },
   {
     id: '2',
