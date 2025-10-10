@@ -12,7 +12,8 @@ const Footer = () => {
             <img 
               src="https://customer-assets.emergentagent.com/job_ba49e502-e040-4bc8-9329-e16b96d2d052/artifacts/vgihsuqy_Original%20Media%20Production%20Logo.png" 
               alt="Original Media" 
-              className="h-12 mb-6"
+              className="mb-6"
+              style={{ height: '100px' }}
             />
             <p className="text-white/85 text-base mb-6 max-w-md">
               Creating exceptional media content and hosting engaging conversations through Canada Cafe Podcast. We bring stories to life.
