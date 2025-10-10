@@ -71,7 +71,7 @@ const Header = () => {
             ))}
             <Link
               to="/canada-2025"
-              className="canada-on-button mt-2 px-6 py-3 bg-cyan-400 text-black font-semibold text-sm tracking-wider text-center"
+              className="canada-on-button mt-2 px-6 py-3 font-semibold text-sm tracking-wider text-center"
               onClick={() => setMobileMenuOpen(false)}
             >
               CANADA ON
