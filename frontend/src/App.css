@@ -187,6 +187,25 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 50%;
 }
 
+/* CANADA ON Button - Special Styling */
+.canada-on-button {
+  border: none;
+  border-radius: 0px;
+  transition: all 0.4s ease-in-out;
+  display: inline-block;
+}
+
+.canada-on-button:hover {
+  background: #FF0000 !important;
+  color: #FFFFFF !important;
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+.canada-on-button:active {
+  transform: scale(1.05);
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .dark-header {
