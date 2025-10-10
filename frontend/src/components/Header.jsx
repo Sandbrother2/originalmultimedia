@@ -58,7 +58,7 @@ const Header = () => {
 
       {/* Mobile Navigation */}
       {mobileMenuOpen && (
-        <div className="md:hidden absolute top-20 left-0 w-full bg-black border-t border-white/25 py-4">
+        <div className="md:hidden absolute left-0 w-full bg-black border-t border-white/25 py-4" style={{ top: '150px' }}>
           <nav className="flex flex-col gap-4 px-6">
             {navItems.map((item) => (
               <Link
@@ -70,6 +70,14 @@ const Header = () => {
                 {item.name}
               </Link>
             ))}
+            <a
+              href="#"
+              className="mt-2 px-6 py-3 bg-cyan-400 text-black font-semibold text-sm tracking-wider text-center transition-all duration-400"
+              style={{ border: 'none', borderRadius: '0px' }}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              CANADA ON
+            </a>
           </nav>
         </div>
       )}
