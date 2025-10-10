@@ -73,7 +73,7 @@ const Podcast = () => {
       <Header />
 
       {/* Hero Section */}
-      <section className="pt-32 pb-16 px-6 md:px-20">
+      <section className="pb-16 px-6 md:px-20" style={{ paddingTop: '180px' }}>
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
