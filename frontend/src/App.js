@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import MeetUs from "./pages/MeetUs";
 import Creations from "./pages/Creations";
 import Podcast from "./pages/Podcast";
+import Booking from "./pages/Booking";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
           <Route path="/meet-us" element={<MeetUs />} />
           <Route path="/creations" element={<Creations />} />
           <Route path="/podcast" element={<Podcast />} />
+          <Route path="/booking" element={<Booking />} />
         </Routes>
       </BrowserRouter>
     </div>
