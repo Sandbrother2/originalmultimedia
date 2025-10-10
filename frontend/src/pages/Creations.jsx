@@ -16,7 +16,7 @@ const Creations = () => {
       <Header />
 
       {/* Hero Section */}
-      <section className="pt-32 pb-16 px-6 md:px-20">
+      <section className="pb-16 px-6 md:px-20" style={{ paddingTop: '180px' }}>
         <div className="max-w-6xl mx-auto text-center">
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">Our <span className="text-cyan-400">Creations</span></h1>
           <p className="text-xl text-white/85 leading-relaxed max-w-3xl mx-auto">
