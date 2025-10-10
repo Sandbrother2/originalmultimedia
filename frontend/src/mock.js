@@ -140,6 +140,97 @@ export const mockPodcastEpisodes = [
 
 export const categories = ['All', 'Documentary', 'Commercial', 'Music Video', 'Film'];
 
+export const mockNews = [
+  {
+    id: '1',
+    title: 'Original Media Production Expands to Vancouver',
+    category: 'Company News',
+    date: '2025-01-10',
+    excerpt: 'We are thrilled to announce the opening of our new production studio in Vancouver, bringing world-class media production to the West Coast.',
+    image: 'https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=800&h=600&fit=crop',
+    content: 'Original Media Production is expanding its operations with a brand new state-of-the-art studio in Vancouver, British Columbia. This expansion marks a significant milestone in our mission to provide exceptional media production services across Canada.',
+    author: 'John Abdelnour',
+    featured: true
+  },
+  {
+    id: '2',
+    title: 'Canada Cafe Podcast Hits 1 Million Downloads',
+    category: 'Milestone',
+    date: '2025-01-08',
+    excerpt: 'Our flagship podcast reaches a major milestone, celebrating diverse Canadian voices and stories from coast to coast.',
+    image: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=800&h=600&fit=crop',
+    content: 'Canada Cafe Podcast has officially surpassed 1 million downloads, making it one of the fastest-growing Canadian podcasts. Thank you to our amazing listeners for your continued support.',
+    author: 'Amr Abdelwaheb',
+    featured: true
+  },
+  {
+    id: '3',
+    title: 'Introducing Indigenous Voices Initiative 2025',
+    category: 'Community',
+    date: '2025-01-05',
+    excerpt: 'Launching a dedicated program to amplify Indigenous Canadian stories through documentary and podcast series.',
+    image: 'https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=800&h=600&fit=crop',
+    content: 'We are proud to announce the Indigenous Voices Initiative, a comprehensive program dedicated to showcasing Indigenous Canadian perspectives, stories, and culture through high-quality documentary and podcast content.',
+    author: 'John Abdelnour',
+    featured: false
+  },
+  {
+    id: '4',
+    title: 'Award-Winning Documentary Now Streaming',
+    category: 'Projects',
+    date: '2025-01-03',
+    excerpt: 'Our latest documentary on Canadian innovation wins Best Documentary at the Toronto Film Festival.',
+    image: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&h=600&fit=crop',
+    content: 'Northern Innovation, our documentary exploring Canadian tech startups and innovators, has won Best Documentary at the Toronto Film Festival and is now available for streaming on major platforms.',
+    author: 'Amr Abdelwaheb',
+    featured: false
+  },
+  {
+    id: '5',
+    title: 'Youth Creator Program Applications Open',
+    category: 'Education',
+    date: '2024-12-28',
+    excerpt: 'Applications now open for our mentorship program supporting emerging Canadian creators aged 18-25.',
+    image: 'https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&h=600&fit=crop',
+    content: 'We are accepting applications for our Youth Creator Program, offering mentorship, equipment access, and professional guidance to the next generation of Canadian media creators.',
+    author: 'John Abdelnour',
+    featured: false
+  },
+  {
+    id: '6',
+    title: 'Behind the Scenes: Commercial Production Process',
+    category: 'Industry Insights',
+    date: '2024-12-22',
+    excerpt: 'Take a look at our creative process from concept to final delivery in commercial video production.',
+    image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop',
+    content: 'Join us for an in-depth look at how we create compelling commercial content, from initial client consultation through pre-production, filming, and post-production.',
+    author: 'Amr Abdelwaheb',
+    featured: false
+  },
+  {
+    id: '7',
+    title: 'Sustainable Production Practices in 2025',
+    category: 'Sustainability',
+    date: '2024-12-18',
+    excerpt: 'Our commitment to eco-friendly production methods and carbon-neutral operations.',
+    image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&h=600&fit=crop',
+    content: 'Original Media Production is implementing comprehensive sustainable practices across all our operations, including carbon-neutral production methods, renewable energy usage, and waste reduction initiatives.',
+    author: 'John Abdelnour',
+    featured: false
+  },
+  {
+    id: '8',
+    title: 'Partnership with Montreal Film Academy',
+    category: 'Partnerships',
+    date: '2024-12-15',
+    excerpt: 'Collaborating with Montreal Film Academy to provide hands-on training opportunities for film students.',
+    image: 'https://images.unsplash.com/photo-1558769132-cb1aea8c75e1?w=800&h=600&fit=crop',
+    content: 'We are excited to announce our partnership with Montreal Film Academy, offering students real-world production experience through internships and collaborative projects.',
+    author: 'Amr Abdelwaheb',
+    featured: false
+  }
+];
+
 export const mockBookings = [
   {
     id: '1',
