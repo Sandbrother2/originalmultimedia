@@ -63,15 +63,18 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-white/70 text-base">
                 <Mail size={20} className="mt-1 flex-shrink-0" />
-                <span>info@originalmedia.ca</span>
+                <span>info@originalmultimedia.com</span>
               </li>
               <li className="flex items-start gap-3 text-white/70 text-base">
                 <Phone size={20} className="mt-1 flex-shrink-0" />
-                <span>+1 (555) 123-4567</span>
+                <div className="flex flex-col gap-1">
+                  <span>+1 (647) 821-9227</span>
+                  <span>+1 (431) 294-9493</span>
+                </div>
               </li>
               <li className="flex items-start gap-3 text-white/70 text-base">
                 <MapPin size={20} className="mt-1 flex-shrink-0" />
-                <span>Toronto, Ontario, Canada</span>
+                <span>Winnipeg, Manitoba, Canada</span>
               </li>
             </ul>
           </div>
