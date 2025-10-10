@@ -139,7 +139,7 @@ const MeetUs = () => {
                   </div>
                   <div>
                     <p className="text-white font-semibold mb-1">Email</p>
-                    <p className="text-white/70">info@originalmedia.ca</p>
+                    <p className="text-white/70">info@originalmultimedia.com</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -148,7 +148,8 @@ const MeetUs = () => {
                   </div>
                   <div>
                     <p className="text-white font-semibold mb-1">Phone</p>
-                    <p className="text-white/70">+1 (555) 123-4567</p>
+                    <p className="text-white/70">+1 (647) 821-9227</p>
+                    <p className="text-white/70">+1 (431) 294-9493</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -157,7 +158,7 @@ const MeetUs = () => {
                   </div>
                   <div>
                     <p className="text-white font-semibold mb-1">Location</p>
-                    <p className="text-white/70">Toronto, Ontario, Canada</p>
+                    <p className="text-white/70">Winnipeg, Manitoba, Canada</p>
                   </div>
                 </div>
               </div>
