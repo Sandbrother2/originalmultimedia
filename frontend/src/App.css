@@ -16,9 +16,9 @@
   --border-medium: rgba(255, 255, 255, 0.4);
   
   /* Brand Colors */
-  --brand-primary: #00FFD1;
-  --brand-hover: rgba(0, 255, 209, 0.1);
-  --brand-active: #6FD2C0;
+  --brand-primary: #00FFFF;
+  --brand-hover: rgba(0, 255, 255, 0.1);
+  --brand-active: #00CCCC;
   --brand-red: #FF0000;
 }
 
