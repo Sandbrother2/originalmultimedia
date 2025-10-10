@@ -38,13 +38,12 @@ const Header = () => {
               {item.name}
             </Link>
           ))}
-          <a
-            href="#"
-            className="ml-6 px-6 py-3 bg-cyan-400 text-black font-semibold text-sm tracking-wider transition-all duration-400 hover:bg-cyan-300"
-            style={{ border: 'none', borderRadius: '0px' }}
+          <Link
+            to="/canada-2025"
+            className="canada-on-button ml-6 px-6 py-3 bg-cyan-400 text-black font-semibold text-sm tracking-wider"
           >
             CANADA ON
-          </a>
+          </Link>
         </nav>
 
         {/* Mobile Menu Button */}
