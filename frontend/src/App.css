@@ -191,6 +191,10 @@ input[type="range"]::-moz-range-thumb {
 @media (max-width: 768px) {
   .dark-header {
     padding: 16px 20px;
+    height: 100px;
+  }
+  
+  .dark-logo {
     height: 70px;
   }
   
