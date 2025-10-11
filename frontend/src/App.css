@@ -216,7 +216,9 @@ input[type="range"]::-moz-range-thumb {
   }
   
   .dark-logo {
-    height: 70px;
+    height: 50px;
+    max-width: 180px;
+    object-fit: contain;
   }
   
   .dark-nav {
