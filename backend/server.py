@@ -41,6 +41,20 @@ class StatusCheck(BaseModel):
 class StatusCheckCreate(BaseModel):
     client_name: str
 
+class BookingSubmission(BaseModel):
+    name: str
+    email: EmailStr
+    phone: str
+    service: str
+    date: str
+    time: str
+    message: Optional[str] = ""
+
+class BookingResponse(BaseModel):
+    success: bool
+    message: str
+    booking_id: str
+
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
