@@ -90,13 +90,18 @@ async def submit_booking(booking: BookingSubmission):
         # Generate booking ID
         booking_id = str(uuid.uuid4())
         
-        # Save booking to database
-        booking_data = booking.model_dump()
-        booking_data['id'] = booking_id
-        booking_data['created_at'] = datetime.now(timezone.utc)
-        booking_data['status'] = 'pending'
-        
-        await db.bookings.insert_one(booking_data)
+        # Save booking to database (optional - will continue if DB fails)
+        try:
+            booking_data = booking.model_dump()
+            booking_data['id'] = booking_id
+            booking_data['created_at'] = datetime.now(timezone.utc)
+            booking_data['status'] = 'pending'
+            
+            await db.bookings.insert_one(booking_data)
+            logging.info(f"Booking {booking_id} saved to database successfully")
+        except Exception as db_error:
+            logging.warning(f"Failed to save booking to database: {str(db_error)}")
+            # Continue with email sending even if DB save fails
         
         # Send email notification
         recipient_email = os.environ.get('RECIPIENT_EMAIL', 'info@originalmultimedia.com')
