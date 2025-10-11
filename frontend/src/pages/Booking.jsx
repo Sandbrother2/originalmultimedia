@@ -33,19 +33,39 @@ const Booking = () => {
     '1:00 PM', '2:00 PM', '3:00 PM', '4:00 PM', '5:00 PM'
   ];
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Mock booking submission
-    toast.success('Booking request submitted successfully! We\'ll contact you shortly to confirm.');
-    setFormData({
-      name: '',
-      email: '',
-      phone: '',
-      service: '',
-      date: '',
-      time: '',
-      message: ''
-    });
+    
+    try {
+      const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+      const response = await fetch(`${BACKEND_URL}/api/booking`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
+      
+      const data = await response.json();
+      
+      if (response.ok && data.success) {
+        toast.success(data.message || 'Booking request submitted successfully! Check your email for confirmation.');
+        setFormData({
+          name: '',
+          email: '',
+          phone: '',
+          service: '',
+          date: '',
+          time: '',
+          message: ''
+        });
+      } else {
+        toast.error(data.detail || 'Failed to submit booking. Please try again.');
+      }
+    } catch (error) {
+      console.error('Booking submission error:', error);
+      toast.error('Failed to submit booking. Please check your connection and try again.');
+    }
   };
 
   const handleChange = (e) => {
