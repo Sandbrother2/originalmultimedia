@@ -231,6 +231,126 @@ export const mockNews = [
   }
 ];
 
+export const mockRadioStations = [
+  {
+    id: '1',
+    name: 'Canada Cafe Radio',
+    location: 'Winnipeg, MB',
+    genre: 'Talk & Entertainment',
+    description: 'Your home for engaging conversations, interviews, and Canadian content',
+    streamUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',
+    frequency: '101.5 FM'
+  },
+  {
+    id: '2',
+    name: 'CBC Radio One',
+    location: 'National',
+    genre: 'News & Current Affairs',
+    description: 'Canada\'s national public broadcaster with news, current affairs and documentaries',
+    streamUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3',
+    frequency: '99.1 FM'
+  },
+  {
+    id: '3',
+    name: 'Indie Canadian Music',
+    location: 'Toronto, ON',
+    genre: 'Indie & Alternative',
+    description: 'Showcasing the best in Canadian independent music',
+    streamUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3',
+    frequency: '105.3 FM'
+  },
+  {
+    id: '4',
+    name: 'Jazz Manitoba',
+    location: 'Winnipeg, MB',
+    genre: 'Jazz & Blues',
+    description: 'Smooth jazz and blues from local and international artists',
+    streamUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3',
+    frequency: '97.7 FM'
+  },
+  {
+    id: '5',
+    name: 'Rock Canada',
+    location: 'Vancouver, BC',
+    genre: 'Rock & Classic Rock',
+    description: 'The best rock music from Canada and around the world',
+    streamUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3',
+    frequency: '103.9 FM'
+  },
+  {
+    id: '6',
+    name: 'Urban Beats',
+    location: 'Montreal, QC',
+    genre: 'Hip Hop & R&B',
+    description: 'Urban music, hip hop, R&B and the latest hits',
+    streamUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3',
+    frequency: '107.1 FM'
+  }
+];
+
+export const mockMagazines = [
+  {
+    id: '1',
+    title: 'Canadian Media Innovators 2025',
+    issue: 'January 2025',
+    coverImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=1200&fit=crop',
+    description: 'Featuring the top media innovators shaping Canada\'s creative landscape',
+    category: 'Industry Insights',
+    pages: 64,
+    featured: true
+  },
+  {
+    id: '2',
+    title: 'Behind the Lens',
+    issue: 'December 2024',
+    coverImage: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&h=1200&fit=crop',
+    description: 'Exclusive interviews with award-winning cinematographers',
+    category: 'Photography',
+    pages: 48,
+    featured: true
+  },
+  {
+    id: '3',
+    title: 'Podcast Revolution',
+    issue: 'November 2024',
+    coverImage: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=800&h=1200&fit=crop',
+    description: 'How podcasting is transforming Canadian media',
+    category: 'Digital Media',
+    pages: 56,
+    featured: false
+  },
+  {
+    id: '4',
+    title: 'Marketing Trends 2025',
+    issue: 'October 2024',
+    coverImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=1200&fit=crop',
+    description: 'The future of digital marketing and advertising',
+    category: 'Marketing',
+    pages: 72,
+    featured: false
+  },
+  {
+    id: '5',
+    title: 'Stories That Matter',
+    issue: 'September 2024',
+    coverImage: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=1200&fit=crop',
+    description: 'Documentary filmmaking in the modern age',
+    category: 'Film',
+    pages: 52,
+    featured: false
+  },
+  {
+    id: '6',
+    title: 'Canadian Content Creators',
+    issue: 'August 2024',
+    coverImage: 'https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&h=1200&fit=crop',
+    description: 'Celebrating homegrown talent and creativity',
+    category: 'Creators',
+    pages: 60,
+    featured: false
+  }
+];
+
 export const mockBookings = [
   {
     id: '1',
