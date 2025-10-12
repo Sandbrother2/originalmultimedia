@@ -19,7 +19,7 @@ const Home = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-                CANADA <span className="canada-on-hero">ON</span>
+                CANADA <Link to="/canada-2025" className="canada-on-hero">ON</Link>
               </h1>
               <p className="text-xl text-white/85 mb-8 leading-relaxed">
                 Original Media Production brings your vision to life through exceptional storytelling, 
