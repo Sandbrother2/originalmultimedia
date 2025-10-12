@@ -56,8 +56,8 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/booking" className="text-white/70 hover:text-cyan-400 transition-colors text-base">
-                  Booking
+                <Link to="/submit-now" className="text-white/70 hover:text-cyan-400 transition-colors text-base">
+                  Submit Now
                 </Link>
               </li>
               <li>
