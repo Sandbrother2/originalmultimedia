@@ -37,8 +37,12 @@ const Booking = () => {
     e.preventDefault();
     
     try {
-      const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-      const response = await fetch(`${BACKEND_URL}/api/booking`, {
+      // Use relative URL for Vercel deployment
+      const apiUrl = process.env.REACT_APP_BACKEND_URL 
+        ? `${process.env.REACT_APP_BACKEND_URL}/api/booking`
+        : '/api/booking';
+      
+      const response = await fetch(apiUrl, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
