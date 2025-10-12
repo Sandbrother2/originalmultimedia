@@ -37,6 +37,18 @@ class BookingResponse(BaseModel):
     message: str
     booking_id: str
 
+class GeneralSubmission(BaseModel):
+    name: str
+    email: EmailStr
+    phone: Optional[str] = ""
+    subject: str
+    message: str
+
+class SubmissionResponse(BaseModel):
+    success: bool
+    message: str
+    submission_id: str
+
 # Root endpoint
 @app.get("/")
 @app.get("/api")
