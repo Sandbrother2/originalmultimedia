@@ -1,0 +1,67 @@
+{
+  "name": "Original Media Production",
+  "short_name": "Original Media",
+  "description": "Original Media Production & Canada Cafe Podcast - Where Innovations Become Reality",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00FFFF",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "entertainment",
+    "news",
+    "productivity"
+  ],
+  "shortcuts": [
+    {
+      "name": "Submit Now",
+      "short_name": "Submit",
+      "description": "Submit your project",
+      "url": "/submit-now",
+      "icons": [
+        {
+          "src": "/logo192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Podcast",
+      "short_name": "Podcast",
+      "description": "Listen to Canada Cafe Podcast",
+      "url": "/podcast",
+      "icons": [
+        {
+          "src": "/logo192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Radio",
+      "short_name": "Radio",
+      "description": "Listen to radio stations",
+      "url": "/radio",
+      "icons": [
+        {
+          "src": "/logo192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
