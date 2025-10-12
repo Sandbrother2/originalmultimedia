@@ -61,6 +61,21 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/radio" className="text-white/70 hover:text-cyan-400 transition-colors text-base">
+                  Radio
+                </Link>
+              </li>
+              <li>
+                <Link to="/digital-marketing" className="text-white/70 hover:text-cyan-400 transition-colors text-base">
+                  Digital Marketing
+                </Link>
+              </li>
+              <li>
+                <Link to="/magazine" className="text-white/70 hover:text-cyan-400 transition-colors text-base">
+                  Magazine
+                </Link>
+              </li>
+              <li>
                 <Link to="/canada-2025" className="text-white/70 hover:text-cyan-400 transition-colors text-base">
                   Canada 2025
                 </Link>
