@@ -74,7 +74,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-white/70 text-base">
                 <Mail size={20} className="mt-1 flex-shrink-0" />
-                <span>info@originalmultimedia.com</span>
+                <span>john@originalmultimedia.com</span>
               </li>
               <li className="flex items-start gap-3 text-white/70 text-base">
                 <Phone size={20} className="mt-1 flex-shrink-0" />
