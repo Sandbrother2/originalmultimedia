@@ -208,6 +208,38 @@ input[type="range"]::-moz-range-thumb {
   transform: scale(1.05);
 }
 
+/* CANADA ON Hero Text - Special Styling */
+.canada-on-hero {
+  display: inline-block;
+  background: #FF0000;
+  color: #FFFFFF;
+  padding: 10px 30px;
+  border: 3px solid #FF0000;
+  border-radius: 0px;
+  transition: all 0.4s ease-in-out;
+  margin-left: 20px;
+  vertical-align: baseline;
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+.canada-on-hero:hover {
+  background: #00FFFF;
+  color: #000000;
+  border-color: #00FFFF;
+  transform: scale(1.1);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.6);
+  animation: none;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 0, 0, 0.8), 0 0 60px rgba(255, 0, 0, 0.4);
+  }
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .dark-header {
