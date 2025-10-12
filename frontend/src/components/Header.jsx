@@ -11,7 +11,7 @@ const Header = () => {
     { name: 'Our Creations', path: '/creations' },
     { name: 'Podcast', path: '/podcast' },
     { name: 'News', path: '/news' },
-    { name: 'Booking', path: '/booking' }
+    { name: 'Submit Now', path: '/submit-now' }
   ];
 
   const isActive = (path) => location.pathname === path;
