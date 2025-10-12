@@ -263,4 +263,10 @@ input[type="range"]::-moz-range-thumb {
     font-size: 16px;
     min-height: 48px;
   }
+  
+  .canada-on-hero {
+    padding: 8px 20px;
+    margin-left: 10px;
+    font-size: 0.9em;
+  }
 }
