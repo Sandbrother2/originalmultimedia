@@ -8,6 +8,7 @@ import Booking from "./pages/Booking";
 import BookingAdmin from "./pages/BookingAdmin";
 import Canada2025 from "./pages/Canada2025";
 import News from "./pages/News";
+import SubmitNow from "./pages/SubmitNow";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="/podcast" element={<Podcast />} />
           <Route path="/news" element={<News />} />
           <Route path="/booking" element={<Booking />} />
+          <Route path="/submit-now" element={<SubmitNow />} />
           <Route path="/booking-admin" element={<BookingAdmin />} />
           <Route path="/canada-2025" element={<Canada2025 />} />
         </Routes>
