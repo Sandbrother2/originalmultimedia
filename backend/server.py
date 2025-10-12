@@ -102,21 +102,16 @@ async def submit_booking(booking: BookingSubmission):
         # Generate booking ID
         booking_id = str(uuid.uuid4())
         
-        # Save booking to database (optional - will continue if DB fails)
-        try:
-            booking_data = booking.model_dump()
-            booking_data['id'] = booking_id
-            booking_data['created_at'] = datetime.now(timezone.utc)
-            booking_data['status'] = 'pending'
-            
-            await db.bookings.insert_one(booking_data)
-            logging.info(f"Booking {booking_id} saved to database successfully")
-        except Exception as db_error:
-            logging.warning(f"Failed to save booking to database: {str(db_error)}")
-            # Continue with email sending even if DB save fails
+        # Save booking to database
+        booking_data = booking.dict()
+        booking_data['id'] = booking_id
+        booking_data['created_at'] = datetime.utcnow()
+        booking_data['status'] = 'pending'
+        
+        await db.bookings.insert_one(booking_data)
         
         # Send email notification
-        recipient_email = os.environ.get('RECIPIENT_EMAIL', 'info@originalmultimedia.com')
+        recipient_email = os.environ.get('RECIPIENT_EMAIL', 'john@originalmultimedia.com')
         sender_email = os.environ.get('SENDER_EMAIL', 'bookings@resend.dev')
         
         email_html = f"""
@@ -143,7 +138,7 @@ async def submit_booking(booking: BookingSubmission):
                     
                     <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
                         <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Booking ID: {booking_id}</p>
-                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Submitted: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}</p>
+                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Submitted: {datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S UTC')}</p>
                     </div>
                 </div>
             </body>
@@ -169,6 +164,77 @@ async def submit_booking(booking: BookingSubmission):
     except Exception as e:
         logging.error(f"Error processing booking: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Failed to process booking: {str(e)}")
+
+@api_router.post("/submit", response_model=SubmissionResponse)
+async def submit_general(submission: GeneralSubmission):
+    try:
+        # Generate submission ID
+        submission_id = str(uuid.uuid4())
+        
+        # Save submission to database
+        submission_data = submission.dict()
+        submission_data['id'] = submission_id
+        submission_data['created_at'] = datetime.utcnow()
+        submission_data['status'] = 'new'
+        submission_data['type'] = 'general_submission'
+        
+        await db.submissions.insert_one(submission_data)
+        
+        # Send email notification
+        recipient_email = os.environ.get('RECIPIENT_EMAIL', 'john@originalmultimedia.com')
+        sender_email = os.environ.get('SENDER_EMAIL', 'bookings@resend.dev')
+        
+        email_html = f"""
+        <html>
+            <body style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+                <div style="background: #000000; color: #FFFFFF; padding: 30px; border: 2px solid #FF0000;">
+                    <h1 style="color: #FF0000; margin: 0 0 20px 0;">New Submission - Submit Now Form</h1>
+                    
+                    <div style="background: rgba(255, 255, 255, 0.05); padding: 20px; margin: 20px 0; border: 1px solid rgba(255, 255, 255, 0.1);">
+                        <h2 style="color: #00FFFF; font-size: 18px; margin: 0 0 15px 0;">Contact Information</h2>
+                        <p><strong style="color: #00FFFF;">Name:</strong> {submission.name}</p>
+                        <p><strong style="color: #00FFFF;">Email:</strong> {submission.email}</p>
+                        {f'<p><strong style="color: #00FFFF;">Phone:</strong> {submission.phone}</p>' if submission.phone else ''}
+                    </div>
+                    
+                    <div style="background: rgba(255, 255, 255, 0.05); padding: 20px; margin: 20px 0; border: 1px solid rgba(255, 255, 255, 0.1);">
+                        <h2 style="color: #00FFFF; font-size: 18px; margin: 0 0 15px 0;">Subject</h2>
+                        <p style="font-size: 16px; font-weight: bold;">{submission.subject}</p>
+                    </div>
+                    
+                    <div style="background: rgba(255, 255, 255, 0.05); padding: 20px; margin: 20px 0; border: 1px solid rgba(255, 255, 255, 0.1);">
+                        <h2 style="color: #00FFFF; font-size: 18px; margin: 0 0 15px 0;">Message</h2>
+                        <p style="white-space: pre-wrap;">{submission.message}</p>
+                    </div>
+                    
+                    <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
+                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Submission ID: {submission_id}</p>
+                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 14px;">Submitted: {datetime.utcnow().strftime('%Y-%m-%d %H:%M:%S UTC')}</p>
+                    </div>
+                </div>
+            </body>
+        </html>
+        """
+        
+        params = {
+            "from": sender_email,
+            "to": [recipient_email],
+            "subject": f"New Submission: {submission.subject} - {submission.name}",
+            "html": email_html,
+        }
+        
+        email_result = resend.Emails.send(params)
+        logging.info(f"Submit Now email sent successfully: {email_result}")
+        
+        return SubmissionResponse(
+            success=True,
+            message="Submission sent successfully! We'll get back to you soon.",
+            submission_id=submission_id
+        )
+        
+    except Exception as e:
+        logging.error(f"Error processing submission: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"Failed to process submission: {str(e)}")
 
 # Include the router in the main app
 app.include_router(api_router)
