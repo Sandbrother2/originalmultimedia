@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { BookOpen, Download, Eye, Calendar } from 'lucide-react';\nimport Header from '../components/Header';
+import { BookOpen, Download, Eye, Calendar } from 'lucide-react';
+import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { mockMagazines } from '../mock';
 
