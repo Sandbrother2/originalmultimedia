@@ -38,12 +38,14 @@ const Header = () => {
               {item.name}
             </Link>
           ))}
-          <Link
-            to="/canada-2025"
-            className="canada-on-button ml-6 px-6 py-3 font-semibold text-sm tracking-wider"
+          <a
+            href="https://sabaho.ca"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="sabaho-button ml-6 px-6 py-3 font-semibold text-sm tracking-wider"
           >
-            CANADA ON
-          </Link>
+            Sabaho Canada
+          </a>
         </nav>
 
         {/* Mobile Menu Button */}
