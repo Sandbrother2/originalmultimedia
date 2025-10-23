@@ -1,11 +1,11 @@
 {
-  "name": "Original Media Production",
-  "short_name": "Original Media",
-  "description": "Original Media Production & Canada Cafe Podcast - Where Innovations Become Reality",
+  "name": "Sabaho Canada - Original Media Production",
+  "short_name": "Sabaho Canada",
+  "description": "Sabaho Canada - Original Media Production & Canada Cafe Podcast - Where Innovations Become Reality",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#00FFFF",
+  "background_color": "#1a1a1a",
+  "theme_color": "#FFD700",
   "orientation": "portrait-primary",
   "icons": [
     {
