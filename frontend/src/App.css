@@ -274,9 +274,9 @@ input[type="range"]::-moz-range-thumb {
     min-height: 48px;
   }
   
-  .canada-on-hero {
+  .sabaho-hero {
     padding: 8px 20px;
-    margin-left: 10px;
+    margin-right: 10px;
     font-size: 0.9em;
   }
 }
